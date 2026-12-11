@@ -38,7 +38,7 @@ Resources:
         DesiredvCpus: 0
         MaxvCpus: 2
         InstanceTypes:
-          - t3.small
+          - optimal
         Subnets:
           - !Ref SubnetAId
           - !Ref SubnetBId

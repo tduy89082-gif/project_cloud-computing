@@ -2,6 +2,8 @@
 
 Starter kit triển khai cho nhóm **3buanhan**: Duy / Nguyên / Kiệt. Đây là bộ lab phục vụ học tập, không phải cấu hình production. Làm theo `docs/runbook.md` theo thứ tự; không chạy từng module trên ba hạ tầng độc lập.
 
+> Để trình bày bản đã triển khai mà không chạy lại deployment, xem [`CO3141_README_DEMO.md`](CO3141_README_DEMO.md).
+
 ## Mô hình nhóm
 
 - **Duy:** CloudFormation nền tảng, VPC/ECS/EC2, Resource Management, Auto Scaling, inventory, rightsizing và chi phí.
@@ -18,7 +20,7 @@ Starter kit triển khai cho nhóm **3buanhan**: Duy / Nguyên / Kiệt. Đây l
 - `cloudformation/orchestration.yaml`: hai Lambda inline, IAM permissions và Step Functions state machine.
 - `cloudformation/batch.yaml`: AWS Batch managed EC2 compute environment (min/desired vCPU = 0), queue và job definition.
 - `cloudformation/scheduler.yaml`: one-time EventBridge Scheduler target cho ECS worker task.
-- `scripts/`: deploy/test/load/placement/Batch/Scheduler/Kubernetes helpers cho Windows PowerShell.
+- `scripts/`: deploy/test/load/placement/Batch/Scheduler/Kubernetes helpers cho Windows PowerShell; `start-orchestration-demo.ps1` tạo input JSON an toàn cho Step Functions.
 - `k8s/`: kind cluster + Kubernetes topology-spread demo (optional; không phải EKS thật).
 - `docs/runbook.md`: hướng dẫn theo thứ tự từ đầu đến cuối.
 
