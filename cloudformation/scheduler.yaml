@@ -62,7 +62,7 @@ Resources:
       ScheduleExpression: !Sub 'at(${ScheduleAt})'
       ScheduleExpressionTimezone: !Ref ScheduleTimezone
       FlexibleTimeWindow:
-        Mode: OFF
+        Mode: "OFF"
       Target:
         Arn: !Ref ClusterArn
         RoleArn: !GetAtt SchedulerExecutionRole.Arn
